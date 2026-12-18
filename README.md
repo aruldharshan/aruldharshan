@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @aruldharshan
 - 👀 I’m interested in Coding,Networks,Hardware and Writing
-- 🌱 I’m currently learning Data Structures
-- 💞️ I’m looking to collaborate on Competitive coding
+- 🌱 I’m currently learning Soft Computing
+- 💞️ I’m looking to collaborate on Generative Intelligence and LLMs
 - 📫 How to reach me--> arul.dharshan2002@gmail.com
 <div id="header" align="center">
   <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
